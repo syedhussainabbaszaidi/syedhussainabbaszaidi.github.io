@@ -1,5 +1,12 @@
 window.portfolioProjects=[
   {
+    "name": "Elif Nur",
+    "tech": "Shopify",
+    "url": "https://elifnur.pk/",
+    "image": "https://elifnur.pk/cdn/shop/files/IMG_6914_be14593a-68ec-4b88-9b3f-d665b024a199_533x.jpg?v=1778146734",
+    "slug": "elif-nur"
+  },
+  {
     "name": "Lawear",
     "tech": "Shopify",
     "url": "https://lawear.co/",
@@ -496,12 +503,5 @@ window.portfolioProjects=[
     "image": "webImages/Projects/freedomhealthcbd.webp",
     "slug": "freedom-health-cbd"
   }
-,
-  {
-    "name": "Elif Nur",
-    "tech": "Shopify",
-    "url": "https://elifnur.pk/",
-    "image": "https://elifnur.co/cdn/shop/files/IMG_1108.jpg?v=1738859274",
-    "slug": "elif-nur"
-  }
+
 ];
