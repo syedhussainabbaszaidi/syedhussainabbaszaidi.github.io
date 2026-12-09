@@ -3,7 +3,7 @@ window.portfolioProjects=[
     "name": "Elif Nur",
     "tech": "Shopify",
     "url": "https://elifnur.pk/",
-    "image": "https://elifnur.pk/cdn/shop/files/IMG_6914_be14593a-68ec-4b88-9b3f-d665b024a199_533x.jpg?v=1778146734",
+    "image": "/webImages/Projects/elifnur.webp",
     "slug": "elif-nur"
   },
   {
