@@ -1,5 +1,12 @@
 window.portfolioProjects=[
   {
+    "name": "Tour in UAE",
+    "tech": "Wordpress",
+    "url": "https://tourinuae.com/",
+    "image": "webImages/Projects/tourinuae.webp",
+    "slug": "tour-in-uae"
+  },
+  {
     "name": "Elif Nur",
     "tech": "Shopify",
     "url": "https://elifnur.pk/",
